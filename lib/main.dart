@@ -68,7 +68,7 @@ class HomeScreen extends StatelessWidget {
                   ),
                 );
               },
-              child: Text('View Flashcards'),
+              child: Text('View Flashcards Hello'),
             ),
             SizedBox(height: 20,),
 

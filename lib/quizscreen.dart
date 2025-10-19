@@ -142,6 +142,7 @@ class _QuizScreenState extends State<QuizScreen> {
                 onPressed: () {
                   if (_answerController.text.isNotEmpty) {
                     _checkAnswer();
+
                   } else {
                     ScaffoldMessenger.of(context).showSnackBar(
                       SnackBar(content: Text('Please enter an answer.')),
